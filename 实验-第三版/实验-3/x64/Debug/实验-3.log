@@ -1,0 +1,5 @@
+﻿  Round.cpp
+D:\Visual Studio\项目\实验-第二版\Round.cpp(24,17): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+  bank.cpp
+  正在生成代码...
+  实验-3.vcxproj -> D:\Visual Studio\项目\实验-第二版\x64\Debug\实验-3.exe
