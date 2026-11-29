@@ -1,0 +1,15 @@
+﻿  Graphic.cpp
+  Round.cpp
+D:\Visual Studio\项目\实验-第三版\Round.cpp(24,17): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+  Square.cpp
+D:\Visual Studio\项目\实验-第三版\Square.cpp(25,16): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\Visual Studio\项目\实验-第三版\Square.cpp(29,10): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+  Triangle.cpp
+D:\Visual Studio\项目\实验-第三版\Triangle.cpp(40,14): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\Visual Studio\项目\实验-第三版\Triangle.cpp(45,10): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+  bank.cpp
+  main.cpp
+D:\Visual Studio\项目\实验-第三版\main.cpp(9,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  mode.cpp
+  正在生成代码...
+  实验-3.vcxproj -> D:\Visual Studio\项目\实验-第三版\x64\Debug\实验-3.exe
